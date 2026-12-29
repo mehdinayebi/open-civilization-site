@@ -313,6 +313,7 @@ test('working integrations are untouched', () => {
     'https://open.spotify.com/show/opencivilization',
     'https://youtube.com/@opencivilization',
     'https://opencivilization.fm/rss',
+    'https://mehdinayebi.com/',
     'https://x.com/mehdinayebi',
     'https://linkedin.com/in/mehdinayebi',
   ]) {

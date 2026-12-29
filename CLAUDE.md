@@ -672,7 +672,7 @@ Compacted 2026-07-31. It was the tallest low-value block on the page and carried
 
 - Section header is **"Mehdi Nayebi."** — one header, not two. The giant `Mehdi / Nayebi` display lockup below it is gone; it duplicated the header.
 - The `HOST & CREATOR` label and "Entrepreneur, operator, and host of Open Civilization" are gone; they restated the section name.
-- Contact is **one inline line** (`contact@opencivilization.fm · X · LinkedIn`), small mono caps, no arrows, no rules. Not three full-width rows.
+- Contact is **one inline line** (`contact@opencivilization.fm · mehdinayebi.com · X · LinkedIn`), small mono caps, no arrows, no rules. Not three full-width rows.
 - **The bio text itself is unchanged and must stay that way.**
 - **Open:** the spec's preferred layout (Option A) is a portrait in a left column beside the bio. It is blocked on a photograph. The site has no human face anywhere, which is the cheapest available fix for its coldness. Until a photo exists the bio runs at a comfortable measure (Option B). Search `TODO: Option A` in `public/index.html`.
 
